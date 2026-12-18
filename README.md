@@ -1,8 +1,10 @@
 # Nextide installers
 
-One-line setup scripts for Nextide's internal tools. Each tool's repository is private; you need an invite to the
-`nextidemedia` GitHub organisation. The scripts here hold no secrets or data: they install the basics, sign you in to
-GitHub in your browser, clone the private repository and run the full installer inside it.
+These one-line installers help invited team members set up private Nextide tools. You need access to the `nextidemedia` GitHub organisation.
+
+Each tool’s repository is private. The scripts install the basics, sign you in
+to GitHub in your browser, clone the repository and run the installer inside it.
+The scripts contain no secrets or data.
 
 ## video-maker
 
